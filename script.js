@@ -1,7 +1,7 @@
 (() => {
     "use strict";
 
-    const WHATSAPP_NUMBER = "584120000000";
+    const WHATSAPP_NUMBER = "+584247777965";
     const STORAGE_KEY = "mundofit_clone_cart_v1";
 
     const products = [
